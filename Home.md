@@ -9,6 +9,7 @@ Hospedagem: Firebase
 ## Cronograma
 
 **Data Inicial do projeto: 22/11/2018**
+
 **Data Inicial do projeto: 05/04/2019**
 
 
