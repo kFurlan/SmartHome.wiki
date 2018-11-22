@@ -1,0 +1,1 @@
+[Documentação](https://github.com/kFurlan/SmartHome/tree/master/docs)
